@@ -20,6 +20,8 @@ in bagging area" joke.
 import os
 import sys
 
+# Gate pick (candidate #8, 13/15): the machine refuses to recognise the
+# shopper's performed identity as an item — the sharpest twist of the set.
 ENTRY = "Item not recognised: your attempt to look like someone who meal-preps."
 
 MAX_CHARS = 200
